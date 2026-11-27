@@ -54,11 +54,12 @@ I am a final-year Computer Science student at Wolkite University with a focus on
 
 ## Featured Projects
 
-| Project | Description | Tech |
-|---------|-------------|------|
-| [Project Name](https://github.com/shanbu27/repo) | One-line description of what it does | PHP, MySQL, JavaScript |
-| [Project Name](https://github.com/shanbu27/repo) | One-line description of what it does | React Native |
-| Final-Year Project | Campus-related web and mobile system (in progress) | To be added |
+| Project | Description | Technologies |
+|---------|-------------|--------------|
+| **Royal Fitness Website** | A fitness website designed to present gym services and information. | HTML, CSS, JavaScript |
+| **Traffic Light Management System** | A C++ project that simulates traffic light operations and uses file handling. | C++ |
+| **Academic Quiz System** | A desktop quiz application developed using Java and object-oriented programming. | Java, Swing, OOP |
+| **GurageGo (Final-Year Project)** | A tourism platform for exploring Gurage cultural heritage, tourist attractions, and local services. Currently in progress. | Web Technologies, MySQL | | To be added |
 
 ---
 
