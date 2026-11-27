@@ -1,6 +1,7 @@
-# 👋 Hi, I'm Shanbel Zinabe
+# Shanbel Zinabe
 
-### 4th Year Computer Science Student | Full-Stack & Mobile Developer
+**Computer Science Student · Full-Stack & Mobile Developer**
+Wolkite University, Ethiopia
 
 <p align="left">
   <img src="https://komarev.com/ghpvc/?username=shanbu27&label=Profile%20views&color=0e75b6&style=flat" alt="Profile Views" />
@@ -9,58 +10,67 @@
 
 ---
 
-## 🚀 About Me
+## About
 
-- 🎓 **Education:** 4th Year Computer Science student at **Wolkite University**
-- 💻 **Expertise:** Full-Stack Web Development
-- 📱 **Also building:** Cross-platform mobile apps with React Native
-- 🛠️ **Current Focus:** Responsive, user-friendly, database-driven applications, including my final-year project
-- 🌱 **Learning:** Improving my JavaScript & PHP skills and exploring modern web frameworks
-- 📈 **Goal:** Growing step by step and contributing to impactful projects
+I am a final-year Computer Science student at Wolkite University with a focus on building responsive, user-friendly, database-driven applications for the web and mobile. I enjoy turning ideas into working products, and I am continuously improving my skills through hands-on projects.
 
----
+**Currently**
+- Building full-stack web applications and cross-platform mobile apps
+- Strengthening my Python, PHP, and React Native skills
+- Exploring modern web frameworks
 
-## 🛠 Tech Stack
-
-### 💻 Front-End
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="html5" width="45" height="45"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="css3" width="45" height="45"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="45" height="45"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="react" width="45" height="45"/>
-</p>
-
-### ⚙️ Back-End & Database
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="45" height="45"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="mysql" width="45" height="45"/>
-</p>
-
-### 🧰 Tools & Version Control
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="git" width="45" height="45"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" alt="github" width="45" height="45"/>
-</p>
+**Goal:** To keep growing as a software engineer and contribute to impactful projects.
 
 ---
 
-## 📂 Featured Projects
+## Technical Skills
 
-- **Project name** – one-line description (tech used) – [link](https://github.com/shanbu27/repo)
-- **Project name** – one-line description (tech used) – [link](https://github.com/shanbu27/repo)
-- **Final Year Project** – campus-related web + mobile system (in progress)
+**Front-End**
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+
+**Mobile**
+
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat&logo=react&logoColor=61DAFB)
+
+**Back-End & Database**
+
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+
+**Programming Languages**
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+
+**Tools**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 
 ---
 
-## 📊 GitHub Stats
+## Featured Projects
+
+| Project | Description | Tech |
+|---------|-------------|------|
+| [Project Name](https://github.com/shanbu27/repo) | One-line description of what it does | PHP, MySQL, JavaScript |
+| [Project Name](https://github.com/shanbu27/repo) | One-line description of what it does | React Native |
+| Final-Year Project | Campus-related web and mobile system (in progress) | To be added |
+
+---
+
+## GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=shanbu27&show_icons=true&theme=radical" alt="Shanbel's GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=shanbu27&show_icons=true&theme=default" alt="GitHub Stats" />
 </p>
 
 ---
 
-## 📫 Contact
+## Contact
 
 - GitHub: [@shanbu27](https://github.com/shanbu27)
-- Email: your.email@example.com
+- Email:shanbuzina@gmail.com
